@@ -1,0 +1,19 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:linear-gradient(180deg,#111,#333);color:#fff;min-height:100vh}
+header{background:#000;padding:18px;text-align:center} header p{color:#aaa}
+.container{max-width:800px;margin:auto;padding:15px}
+.page{background:#fff;color:#222;border-radius:25px;padding:20px;margin-top:15px}
+.page h2{text-align:center;color:#111;border-bottom:3px solid #e1306c;padding-bottom:10px;margin-bottom:18px}
+.bubble-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.bubble{display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;color:#fff;height:150px;border-radius:50%;padding:10px;text-align:center;box-shadow:0 8px 20px rgba(0,0,0,0.35)}
+.bubble .icon{font-size:46px;width:65px;height:65px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.25);border-radius:50%;margin-bottom:7px}
+.bubble .name{font-size:15px;font-weight:bold} .bubble .user{font-size:11px;opacity:0.9}
+.facebook{background:linear-gradient(135deg,#1877F2,#0a4db3)}
+.youtube{background:linear-gradient(135deg,#FF0000,#b30000)}
+.instagram{background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5)}
+.tiktok{background:linear-gradient(135deg,#000,#333);border:2px solid #ff0050}
+.telegram{background:linear-gradient(135deg,#229ED9,#0a6aa0)}
+.threads{background:linear-gradient(135deg,#000,#444);border:2px solid #fff}
+.snapchat{background:linear-gradient(135deg,#FFFC00,#FFD600);color:#000}
+.gmail{background:linear-gradient(135deg,#25D366,#128C7E)}
+.btn-home{display:block;text-align:center;background:#111;color:#fff;text-decoration:none;font-weight:bold;padding:14px;border-radius:15px;margin-top:20px}
